@@ -8,8 +8,8 @@ Where we are on the way to Prototype v1. Claude updates this after every session
 
 | # | Phase | Task | What I learn | Status | Date | Notes |
 |---|---|---|---|---|---|---|
-| 1 | Foundations | Create the tracker files in the repository and confirm the GitHub and Claude setup works | How the project is stored and how we work together | In progress | 2026-12-14 | Files and folders created and committed. Waiting for Irfan to see them on GitHub. |
-| 2 | Foundations | Learn the basics: voltage, current, power (W = V × A), AC vs DC, circuits, why 230 V is dangerous and 5 V is not | The core electrical concepts | Not started | | |
+| 1 | Foundations | Create the tracker files in the repository and confirm the GitHub and Claude setup works | How the project is stored and how we work together | Done | 2026-12-14 | Files and folders created; Irfan confirmed they show on GitHub. |
+| 2 | Foundations | Learn the basics: voltage, current, power (W = V × A), AC vs DC, circuits, why 230 V is dangerous and 5 V is not | The core electrical concepts | In progress | 2026-12-14 | Lesson sent: water-pipe analogy, kettle label exercise. |
 | 3 | Foundations | Map my kitchen circuits: which sockets share a fuse, fuse rating, what else runs on them | Staying within my apartment's limits | Not started | | |
 | 4 | Parts | Agree the v1 shopping list and budget, then order | What each part does | Not started | | |
 | 5 | Build pipeline | Set up GitHub Actions so every change produces a firmware file automatically | Compiling, automated builds | Not started | | |
@@ -34,4 +34,5 @@ Where we are on the way to Prototype v1. Claude updates this after every session
 ### 2026-12-14: Session 1
 - Created PROGRESS.md, DECISIONS.md, GLOSSARY.md, SHOPPING.md and the folders firmware/, .github/workflows/, docs/wiring/.
 - Explained the overall plan.
-- Started step 1. Next: Irfan confirms the files are visible on GitHub from the phone.
+- Step 1 done: Irfan confirmed the files show on GitHub.
+- Started step 2 (electrical basics). Next: Irfan answers the 3 check questions.
