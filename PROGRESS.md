@@ -34,4 +34,4 @@ Where we are on the way to Prototype v1. Claude updates this after every session
 ### 2026-12-14: Session 1
 - Created PROGRESS.md, DECISIONS.md, GLOSSARY.md, SHOPPING.md and the folders firmware/, .github/workflows/, docs/wiring/.
 - Explained the overall plan.
-- Started step 1. Next: Irfan confirms he can see the files on GitHub from his phone.
+- Started step 1. Next: Irfan confirms the files are visible the files on GitHub from his phone.
