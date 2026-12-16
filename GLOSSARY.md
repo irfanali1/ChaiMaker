@@ -24,11 +24,13 @@ Every new term, in plain words, with an everyday analogy where it helps. Alphabe
 | Jumper wire | A short wire with a plug at each end, for connecting parts without soldering | A short extension lead |
 | Mains | The 230 V AC power from the wall sockets | The city water main under the street |
 | Power | How much work electricity does per second, measured in watts. Power = voltage × current (W = V × A). | Pressure × flow = how hard the water can turn a wheel |
+| PTFE | Teflon: a plastic that stays stable at high temperatures. Used for probe cables near boiling liquid | The coating on a non-stick pan |
 | RCD (German: FI-Schalter) | A wider safety switch that cuts power within milliseconds if current leaks out of a circuit, for example through a person. Has a "T" test button. | A smoke alarm that also turns off the gas |
 | Repository (repo) | The project's folder of files, plus the full history of every change ever made | A binder where nothing is ever thrown away, only added to |
 | Screw terminal | A small clamp where you push a wire in and tighten a screw to hold it | A hose clamp |
 | Sicherungskasten | German for fuse box: the cabinet where all the apartment's circuit breakers sit | The building's water valve cupboard |
 | Smart plug | A certified plug-in socket that can be switched on and off over Wi-Fi | A light switch you operate from your phone |
+| Thermal lag | Delay between switching heat off and the heating actually stopping, because the hot plate stays hot | An oven that keeps baking after you switch it off |
 | Three-phase | A heavier power supply using three live wires at once, used for electric stoves. Not something we touch. | Three water mains feeding one big tap |
 | Volt (V) | The unit of voltage | Bar of pressure |
 | Voltage | The push that drives electricity around a circuit, measured in volts (V) | Water pressure in a pipe |
