@@ -33,6 +33,21 @@ Prices are approximate (checked 2026-12-16) and change often. Search terms are g
 
 **Running total: about €49 now, about €92 including batch 2, up to about €105 with items 8 and 9**
 
+## Links Irfan sent (checked 2026-12-16)
+
+| Link | What it is | Verdict |
+|---|---|---|
+| Seeed XIAO ESP32C3 (B0B94JZ2YF) | Tiny ESP32-C3 board | No: pins usually come unsoldered, needs soldering |
+| Hailege ESP-WROOM-32 (B07Z7SPR34) | ESP32 board with battery socket | No: pin headers come loose in the box, needs soldering |
+| DS18B20 TO-92, 5 pcs (B07VB25GS5) | Bare sensor chips, not a probe | No: not waterproof, cannot go in a pot |
+| Stainless 304 thermowell G1/2 (B0CSS98VBT) | Threaded sleeve for tank walls | Not now: the probe already has a steel tip |
+| DS18B20 probe, 5 pcs, 2 m (B0H8YYH1M3) | Waterproof probe | No: cable material not stated, so likely PVC (not for boiling) |
+| ELEGOO jumper wires 3 sets (B01EV70C78) | Includes female-to-female | **Yes** |
+
+## Smart plug alternative
+
+- NOUS A1T (Tasmota pre-installed): 16 A / 3,680 W, local Wi-Fi control, has the same safety features (start OFF after power cut, auto-off timer). About €17 to €24 single, cheaper per plug in 4-packs. A fine swap if cheaper on the day.
+
 ## What changed after the deep check (2026-12-16)
 
 - **Fixed:** temperature probe must be the high-temperature version. The standard probe's PVC cable is only rated to about 80 to 100°C.
