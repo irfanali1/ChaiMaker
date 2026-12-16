@@ -10,7 +10,7 @@ Where we are on the way to Prototype v1. Claude updates this after every session
 |---|---|---|---|---|---|---|
 | 1 | Foundations | Create the tracker files in the repository and confirm the GitHub and Claude setup works | How the project is stored and how we work together | Done | 2026-12-14 | Files and folders created; Irfan confirmed they show on GitHub. |
 | 2 | Foundations | Learn the basics: voltage, current, power (W = V × A), AC vs DC, circuits, why 230 V is dangerous and 5 V is not | The core electrical concepts | Done | 2026-12-14 | All 3 checks answered well. Kettle 1,850 W = about 8 A. |
-| 3 | Foundations | Map my kitchen circuits: which sockets share a fuse, fuse rating, what else runs on them | Staying within my apartment's limits | In progress | 2026-12-16 | Part A done: worktop sockets are fuse 19 (B16); dishwasher, fridge, microwave, stove on own fuses. See docs/kitchen-circuits.md. Part B: confirm which sockets are on 19. |
+| 3 | Foundations | Map my kitchen circuits: which sockets share a fuse, fuse rating, what else runs on them | Staying within my apartment's limits | Done | 2026-12-16 | Worktop sockets are fuse 19 (B16); dishwasher, fridge, microwave, stove on own fuses. Socket test skipped: we assume all worktop sockets share fuse 19 (decision D4). See docs/kitchen-circuits.md. |
 | 4 | Parts | Agree the v1 shopping list and budget, then order | What each part does | Not started | | |
 | 5 | Build pipeline | Set up GitHub Actions so every change produces a firmware file automatically | Compiling, automated builds | Not started | | |
 | 6 | First install | Plug the ESP32 into any computer with Chrome once and install starter firmware (blinking LED plus Wi-Fi setup) | USB, drivers, flashing | Not started | | |
@@ -40,4 +40,5 @@ Where we are on the way to Prototype v1. Claude updates this after every session
 
 ### 2026-12-16: Session 2
 - Step 3 part A done: fuse box photographed and read. Map saved in docs/kitchen-circuits.md.
-- Next: part B, switch off fuse 19 and test which worktop sockets go dead.
+- Part B (socket test) skipped by choice; assume all worktop sockets are on fuse 19 (D4). Step 3 done.
+- Next: end-of-phase quiz (2 questions), then step 4 shopping list.

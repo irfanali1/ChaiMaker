@@ -22,6 +22,6 @@ Safety layer: two RCDs (FI 1 and FI 2, 40 A, 30 mA) and a main switch (Hauptscha
 - **Rule:** do not run the kettle (or toaster, air fryer, etc.) on the worktop sockets while the chai machine is heating.
 - Good news: dishwasher, fridge, microwave and stove each have their own fuse, so they do not count against fuse 19.
 
-## Still to confirm (part B)
+## Assumption
 
-Which physical worktop sockets are on fuse 19 (all of them, or only some).
+We did not test socket by socket. We treat every worktop socket as being on fuse 19 (decision D4), so the rule above applies to all of them.
