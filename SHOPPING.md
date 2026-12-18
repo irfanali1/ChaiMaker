@@ -3,37 +3,47 @@
 Specific, beginner-friendly parts available in Germany. No soldering needed for v1.
 Prices are approximate (checked 2026-12-16) and change often. Search terms are given so you can compare shops.
 
-**Status:** verified version (v2 of the list), waiting for Irfan's OK before ordering.
+**Status (2026-12-18):** batch 1 mostly ordered from AliExpress on 2026-12-17. Smart plug still to buy. Expected arrival: 1 to 3 weeks.
 
-## Order now: batch 1 (needed for steps 5 to 12)
+## Ordered (AliExpress, 2026-12-17)
 
-| # | Part | Why this one | Where / search term | Approx. € | Status |
+| # | Part | Shop | Order total € (incl. shipping) | Status |
+|---|---|---|---|---|
+| 1 | ESP32-32D development board, USB-C, **"KIT A" with GPIO screw-terminal expansion board** | NEVER GIVE UP Store | 15.45 | Processing |
+| 2 | DS18B20 waterproof probe, 6 x 50 mm stainless steel tip, silicone cable, 1 m | Funny Bunny's Instruments Store | 15.43 | Shipped, awaiting delivery |
+| 3 | DS18B20 adapter module (green screw terminal, built-in resistor) plus jumper cable | AGUHAJSU Global purchase Store | 7.64 | Processing |
+
+**Ordered so far: about €38.50**
+
+## Still to buy
+
+| # | Part | Why | Where | Approx. € | Status |
 |---|---|---|---|---|---|
-| 1 | ESP32 Dev Kit C V4, USB-C, **pins already soldered** (avoid listings that say "unverlötet") | The brain. Cheap, Wi-Fi built in, huge ESPHome community | AZ-Delivery shop or Amazon.de: "AZDelivery ESP32 Dev Kit C V4" | 11 | To order |
-| 2 | DS18B20 probe, **high-temperature version**: cable in PTFE (Teflon) or silicone, rated to 125°C, stainless steel tip (304 or 316) | Measures the chai. Standard probes have PVC cable that softens near 100°C, so they are not fit for boiling liquid | exp-tech.de "DS18B20 high temperature version", or Amazon.de "DS18B20 Silikon 125°C Edelstahl" | 10 | To order |
-| 3 | DS18B20 adapter module (small board with screw terminal and built-in resistor) | The probe's wires clamp in here; the module has 3 pins for jumper wires. Saves adding a resistor by hand | Amazon.de / AZ-Delivery: "DS18B20 Adapter Modul" | 3 | To order |
-| 4 | Jumper wires, **female-to-female**, 20 cm (set) | Plug straight from the adapter module onto the ESP32's pins. Only 3 wires needed | Amazon.de / Berrybase: "Jumper Kabel female female 20cm" | 5 | To order |
-| 5 | Shelly Plug S Gen3 | The only thing that switches 230 V. Certified, rated 2,500 W, local Wi-Fi with no cloud. Has its own auto-off timer, used as a backup safety cut-out | shelly.com or Amazon.de | 20 | To order |
+| 4 | NOUS A1T smart plug, single, Tasmota pre-installed | The only part that switches 230 V. Certified, 16 A, local Wi-Fi, starts OFF after a power cut. Must be bought in Germany (CE-certified), not AliExpress | Amazon.de (single "1st" option) | 18 | To buy |
+| 5 | ELEGOO jumper wires (set with female-to-female) | Spare wires to link the adapter module to the ESP32 | Amazon.de (B01EV70C78) | 7 | **Hold:** the adapter kit already includes a jumper cable. Decide when parts arrive |
 
-**Batch 1 total: about €49**
-
-## Order later: batch 2 (at step 13, after sensing and switching work)
-
-| # | Part | Why this one | Where | Approx. € | Status |
-|---|---|---|---|---|---|
-| 6 | Severin KP 1091 single hot plate, 1,500 W, thermostat knob | Restarts heating when power returns; knob is the backup thermostat. Note: cast iron, so it keeps heating for a while after switch-off. We plan for that in steps 14 and 15 | MediaMarkt, BAUR, Amazon.de | 25 | Later |
-| 7 | Stainless steel saucepan, 18/10, 1.5 to 2 L, flat base 16 to 20 cm | Food-safe pot that fits the 18.5 cm plate | Any kitchen shop | 18 | Later (check if you have one) |
-
-## Only if you don't already have them
+## Order later (at step 13)
 
 | # | Part | Why | Approx. € | Status |
 |---|---|---|---|---|
-| 8 | USB-C cable that carries **data** (not charge-only) | First install from a computer, then power | 5 | Check at home |
-| 9 | USB phone charger, 5 V, at least 1 A, CE-marked | Powers the ESP32 day to day | 8 | Check at home |
+| 6 | Severin KP 1091 hot plate, 1,500 W, thermostat knob | Restarts heating when power returns; knob is the backup thermostat | 25 | Later |
+| 7 | Stainless steel saucepan 18/10, 1.5 to 2 L | Food-safe pot for the 18.5 cm plate | 18 | Later (check if you have one) |
 
-**Running total: about €49 now, about €92 including batch 2, up to about €105 with items 8 and 9**
+## Already owned
 
-## Links Irfan sent (checked 2026-12-16)
+- USB-C cable that carries data, and a 5 V USB phone charger.
+
+**Running total: €38.50 spent, about €56 with the smart plug, about €99 with the hot plate and pot.**
+
+## Note on the adapter module (2026-12-18)
+
+The screw-terminal board in the ESP32 kit and the DS18B20 adapter are **not** the same thing, so the adapter is still useful:
+- The **screw-terminal board** is a "docking station" for the ESP32: every pin gets a screw clamp, so wires can't fall out.
+- The **adapter module** holds the probe's wires and contains a small resistor that the DS18B20 needs to talk reliably. Without it, you would have to add that resistor by hand.
+
+## History of earlier picks (before ordering)
+
+### Links Irfan sent (checked 2026-12-16)
 
 | Link | What it is | Verdict |
 |---|---|---|
@@ -44,11 +54,11 @@ Prices are approximate (checked 2026-12-16) and change often. Search terms are g
 | DS18B20 probe, 5 pcs, 2 m (B0H8YYH1M3) | Waterproof probe | No: cable material not stated, so likely PVC (not for boiling) |
 | ELEGOO jumper wires 3 sets (B01EV70C78) | Includes female-to-female | **Yes** |
 
-## Smart plug alternative
+### Smart plug alternative
 
 - NOUS A1T (Tasmota pre-installed): 16 A / 3,680 W, local Wi-Fi control, has the same safety features (start OFF after power cut, auto-off timer). About €17 to €24 single, cheaper per plug in 4-packs. A fine swap if cheaper on the day.
 
-## What changed after the deep check (2026-12-16)
+### What changed after the deep check (2026-12-16)
 
 - **Fixed:** temperature probe must be the high-temperature version. The standard probe's PVC cable is only rated to about 80 to 100°C.
 - **Removed:** screw terminal breakout board. ESP32 boards come in two widths and the boards often don't line up. With only 3 wires needed, jumper wires straight onto the ESP32 are simpler and cheaper.
